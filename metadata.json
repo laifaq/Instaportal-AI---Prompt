@@ -1,0 +1,6 @@
+{
+  "name": "Instaportal AI",
+  "description": "A specialized tool for generating photorealistic UGC image prompts for the Nano Banana 2 model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
