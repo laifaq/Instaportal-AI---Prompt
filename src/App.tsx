@@ -1,11 +1,13 @@
 import { useState, useEffect } from "react";
-import { Sparkles, Mic, Image as ImageIcon, FileText, Video } from "lucide-react";
+import { Sparkles, Mic, Image as ImageIcon, FileText, Video, Wand2, Film } from "lucide-react";
 import { PromptAffiliate } from "@/components/tabs/PromptAffiliate";
 import { ProductFocus } from "@/components/tabs/ProductFocus";
 import { PostGen } from "@/components/tabs/PostGen";
 import { Influencer } from "@/components/tabs/Influencer";
 import { StoryboardGen } from "@/components/tabs/StoryboardGen";
 import { Voice } from "@/components/tabs/Voice";
+import { ImageGen } from "@/components/tabs/ImageGen";
+import { MotionControl } from "@/components/tabs/MotionControl";
 import { ScriptGen } from "@/components/tabs/ScriptGen";
 import { MotionGen } from "@/components/tabs/MotionGen";
 import { cn } from "@/lib/utils";
@@ -15,7 +17,9 @@ import { LegalWarningModal } from "@/components/LegalWarningModal";
 const MAIN_MENUS = [
   { id: "prompt-gen", label: "Prompt Gen", icon: ImageIcon },
   { id: "motion-gen", label: "Motion Gen", icon: Video },
+  { id: "motion-control", label: "Motion Control", icon: Film },
   { id: "script", label: "Script", icon: FileText },
+  { id: "image-gen", label: "Image Generator", icon: Wand2 },
   { id: "voice", label: "Voice", icon: Mic },
 ];
 
@@ -56,7 +60,7 @@ export default function App() {
               <Sparkles className="w-5 h-5 text-black" />
             </div>
             <h1 className="font-bold text-lg tracking-tight">
-              UniverseAI <span className="text-zinc-500 font-mono text-xs sm:text-sm ml-1">V3.0 BETA</span>
+              Instaportal AI <span className="text-zinc-500 font-mono text-xs sm:text-sm ml-1">V3.0 BETA</span>
             </h1>
           </div>
           
@@ -136,8 +140,15 @@ export default function App() {
           <MotionGen />
         </div>
 
+        <div className={cn(activeMenu === "motion-control" ? "block" : "hidden")}>
+          <MotionControl />
+        </div>
+
         <div className={cn(activeMenu === "script" ? "block" : "hidden")}>
           <ScriptGen />
+        </div>
+        <div className={cn(activeMenu === "image-gen" ? "block" : "hidden")}>
+          <ImageGen />
         </div>
         <div className={cn(activeMenu === "voice" ? "block" : "hidden")}>
           <Voice />

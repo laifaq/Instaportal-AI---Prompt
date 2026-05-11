@@ -85,8 +85,8 @@ export const LOCATIONS = {
 export const ASPECT_RATIOS = ["9:16", "1:1", "16:9", "4:5", "3:4"];
 
 export const VOICE_MODELS = {
-  female: ['Kore', 'Zephyr', 'Aoede', 'Enid', 'Daphne', 'Freya', 'Seraphina'],
-  male: ['Puck', 'Charon', 'Fenrir', 'Gus', 'Aoede-Male'],
+  female: ['Kore', 'Zephyr'],
+  male: ['Puck', 'Charon', 'Fenrir'],
 };
 
 export const JSON_MOTION_SYSTEM_INSTRUCTION = `
