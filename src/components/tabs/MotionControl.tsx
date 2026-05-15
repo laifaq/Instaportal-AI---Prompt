@@ -42,7 +42,7 @@ export function MotionControl() {
       setHistory(prev => [newHistoryItem, ...prev]);
     } catch (error: any) {
       console.error(error);
-      alert(`Failed to start motion control task: ${error.message || 'Unknown error'}. Note: If using local uploads, the API may require public URLs.`);
+      alert(`Failed to start motion control task: ${error.message || 'Unknown error'}`);
     } finally {
       setIsGenerating(false);
     }
